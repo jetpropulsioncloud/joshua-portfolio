@@ -1,0 +1,41 @@
+/* css styles */
+/* css styles */
+
+body {
+  background-color: #F8F5EF;
+  color: #222222;
+}
+
+.navbar {
+  background-color: #12355B;
+}
+
+.navbar-title,
+.navbar-nav .nav-link {
+  color: white;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #A8D5E3;
+}
+
+h1, h2, h3 {
+  color: #12355B;
+}
+
+a {
+  color: #2A9D8F;
+}
+
+a:hover {
+  color: #12355B;
+}
+
+img {
+  border-radius: 12px;
+}
+
+.quarto-title-banner {
+  background-color: #E9F1FA;
+  color: #12355B;
+}

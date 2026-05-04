@@ -1,0 +1,170 @@
+[
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "M.S. Biological Sciences\nCalifornia State Polytechnic University, Pomona\nB.S. Biological Sciences\nCalifornia State Polytechnic University, Pomona"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "",
+    "text": "M.S. Biological Sciences\nCalifornia State Polytechnic University, Pomona\nB.S. Biological Sciences\nCalifornia State Polytechnic University, Pomona"
+  },
+  {
+    "objectID": "cv.html#research-experience",
+    "href": "cv.html#research-experience",
+    "title": "CV",
+    "section": "Research Experience",
+    "text": "Research Experience\nJet Propulsion Laboratory\nResearch experience in planetary protection, microbial contamination control, and Far-UVC sterilization.\nMy work has included surface-based microbiology experiments, bacterial spore recovery, microbial plating, dose-response testing, and evaluation of UV-based sterilization approaches for spacecraft-relevant materials."
+  },
+  {
+    "objectID": "cv.html#selected-research-skills",
+    "href": "cv.html#selected-research-skills",
+    "title": "CV",
+    "section": "Selected Research Skills",
+    "text": "Selected Research Skills\n\nMicrobial plating and colony enumeration\nBacterial spore recovery\nFar-UVC exposure experiments\nDose-response testing\nSurface-based microbiology assays\nData analysis and figure preparation\nScientific writing and presentation"
+  },
+  {
+    "objectID": "cv.html#publications",
+    "href": "cv.html#publications",
+    "title": "CV",
+    "section": "Publications",
+    "text": "Publications\nPetersen, C., Buonanno, M., Guan, L., Hinzer, A., Urbano, J., Hashmi, R., Shuryak, I., Parker, C., & Welch, D. (2024).\nSusceptibility of extremophiles to far-UVC light for bioburden reduction in spacecraft assembly facilities. Life Sciences in Space Research, 41, 56–63.\nhttps://www.sciencedirect.com/science/article/pii/S2214552424000166\nPetersen, C., Urbano, J., Hinzer, A., Shuryak, I., Wang, E., Hashmi, R., Guan, L., Buonanno, M., & Welch, D. (2025).\nSusceptibility of microbes to far-UVC light (222 nm) on spacecraft and cleanroom surfaces. Microbiology Spectrum.\nhttps://journals.asm.org/doi/10.1128/spectrum.02276-25"
+  },
+  {
+    "objectID": "cv.html#presentations",
+    "href": "cv.html#presentations",
+    "title": "CV",
+    "section": "Presentations",
+    "text": "Presentations\nICFUST 2026\nSelected to present first-author research focused on Far-UVC sterilization, bacterial spore survival, and UV-based microbial control."
+  },
+  {
+    "objectID": "cv.html#awards-and-honors",
+    "href": "cv.html#awards-and-honors",
+    "title": "CV",
+    "section": "Awards and Honors",
+    "text": "Awards and Honors\n\n$25,000 ARI Fellowship\nResearch fellowship support for applied microbiology, contamination control, and biological sciences"
+  },
+  {
+    "objectID": "cv.html#research-interests",
+    "href": "cv.html#research-interests",
+    "title": "CV",
+    "section": "Research Interests",
+    "text": "Research Interests\n\nFar-UVC sterilization\nEnvironmental microbiology\nPlanetary protection\nUV-based biocontrol\nInfection prevention\nMicrobial contamination control"
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Home",
+    "section": "Research Interests",
+    "text": "Research Interests\n\nFar-UVC sterilization\nMicrobial contamination control\nPlanetary protection\nEnvironmental microbiology\nUV-based biocontrol\nInfection prevention\nSurface-associated microbial survival"
+  },
+  {
+    "objectID": "index.html#current-focus",
+    "href": "index.html#current-focus",
+    "title": "Home",
+    "section": "Current Focus",
+    "text": "Current Focus\nMy master’s thesis examines how 222 nm Far-UVC radiation affects bacterial spore survival across different surface materials and exposure conditions. I am especially interested in how UV technologies can be used to reduce microbial burden in environments where cleanliness, safety, and material compatibility are important."
+  },
+  {
+    "objectID": "index.html#research-highlights",
+    "href": "index.html#research-highlights",
+    "title": "Home",
+    "section": "Research Highlights",
+    "text": "Research Highlights\n\nCoauthored two peer-reviewed scientific papers on Far-UVC sterilization, microbial survival, and planetary protection\nDeveloped first-author research on 222 nm Far-UVC sterilization of bacterial spores on spacecraft-relevant materials\nSelected to present first-author research at ICFUST 2026\nAwarded a $25,000 ARI Fellowship to support research training and professional development"
+  },
+  {
+    "objectID": "index.html#career-goals",
+    "href": "index.html#career-goals",
+    "title": "Home",
+    "section": "Career Goals",
+    "text": "Career Goals\nMy long-term goal is to become a professor and lead a research program focused on UV-based microbial control, environmental microbiology, and applied sterilization technologies. I hope to contribute to research that supports both public health and space exploration while also mentoring future students in science."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research focuses on Far-UVC sterilization, microbial survival, and surface-associated contamination control. I am especially interested in how ultraviolet technologies can be used to reduce microbial burden in aerospace, environmental, and public health settings."
+  },
+  {
+    "objectID": "research.html#masters-thesis",
+    "href": "research.html#masters-thesis",
+    "title": "Research",
+    "section": "Master’s Thesis",
+    "text": "Master’s Thesis\nMy master’s thesis evaluates the germicidal efficacy of 222 nm Far-UVC radiation against bacterial spores on spacecraft-relevant materials. This work examines how UV dose, surface material, microbial density, and irradiance flux influence microbial survival.\nThe project is connected to planetary protection because spacecraft-associated microorganisms can create contamination concerns during space exploration missions. By studying how spores respond to Far-UVC exposure on different materials, this research helps evaluate whether 222 nm Far-UVC could serve as an additional sterilization approach for sensitive or mission-relevant surfaces."
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\nMy research experience has contributed to two peer-reviewed scientific papers related to Far-UVC sterilization, microbial survival, and planetary protection.\n2024 Publication\nI coauthored Susceptibility of extremophiles to far-UVC light for bioburden reduction in spacecraft assembly facilities, published in Life Sciences in Space Research. This study examined the use of 222 nm Far-UVC light as a microbial reduction tool for planetary protection and spacecraft assembly applications.\n2025 Publication\nI also coauthored Susceptibility of microbes to far-UVC light (222 nm) on spacecraft and cleanroom surfaces, published in Microbiology Spectrum. This study evaluated microbial susceptibility to 222 nm Far-UVC across spacecraft- and cleanroom-relevant materials."
+  },
+  {
+    "objectID": "research.html#first-author-research",
+    "href": "research.html#first-author-research",
+    "title": "Research",
+    "section": "First-Author Research",
+    "text": "First-Author Research\nMy first-author research focuses on the germicidal efficacy of 222 nm Far-UVC radiation against bacterial spores on spacecraft-relevant materials. This work examines how surface material, UV dose, microbial density, and irradiance flux influence bacterial spore survival.\nThis first-author work was selected for presentation at ICFUST 2026, where I will present research related to Far-UVC sterilization and UV-based microbial control."
+  },
+  {
+    "objectID": "research.html#research-support",
+    "href": "research.html#research-support",
+    "title": "Research",
+    "section": "Research Support",
+    "text": "Research Support\nI was awarded a $25,000 ARI Fellowship to support my research training and professional development. This support helped strengthen my experience in experimental microbiology, scientific communication, and applied contamination control research."
+  },
+  {
+    "objectID": "research.html#research-in-practice",
+    "href": "research.html#research-in-practice",
+    "title": "Research",
+    "section": "Research in Practice",
+    "text": "Research in Practice\n\n\n\nPresenting research related to ultraviolet sterilization.\n\n\n\n\n\nResearch environment related to planetary protection and contamination control.\n\n\n\n\n\nResearch setup related to ultraviolet testing."
+  },
+  {
+    "objectID": "research.html#research-areas",
+    "href": "research.html#research-areas",
+    "title": "Research",
+    "section": "Research Areas",
+    "text": "Research Areas\n\n222 nm Far-UVC sterilization\nBacillus spore survival\nSpacecraft-relevant surface materials\nPlanetary protection\nMicrobial contamination control\nEnvironmental microbiology\nUV-based biocontrol"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Thank you for visiting my website.\nFor research, academic, or professional inquiries, please feel free to contact me."
+  },
+  {
+    "objectID": "contact.html#contact-information",
+    "href": "contact.html#contact-information",
+    "title": "Contact",
+    "section": "Contact Information",
+    "text": "Contact Information\nEmail: jm.alea0804@gmail.com\nGitHub: https://github.com/jetpropulsioncloud\nLinkedIn: https://www.linkedin.com/in/joshuaurbano"
+  },
+  {
+    "objectID": "contact.html#professional-interests",
+    "href": "contact.html#professional-interests",
+    "title": "Contact",
+    "section": "Professional Interests",
+    "text": "Professional Interests\nI am interested in research opportunities, graduate and doctoral programs, collaborations, mentorship, and academic pathways related to microbiology, Far-UVC sterilization, environmental microbiology, planetary protection, and UV-based microbial control."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "I am a master’s student in Biological Sciences at California State Polytechnic University, Pomona, with research experience in microbiology, Far-UVC sterilization, and planetary protection.\nMy research focuses on how 222 nm Far-UVC radiation affects bacterial spore survival on spacecraft-relevant surface materials. Through this work, I have developed experience with microbial plating, bacterial spore recovery, dose-response testing, surface-based experiments, and scientific communication.\nMy interests connect environmental microbiology, contamination control, UV-based biocontrol, and infection prevention. I am especially interested in how ultraviolet technologies can be used to reduce microbial burden in settings where safety, cleanliness, and material compatibility are important.\nThrough my work at the Jet Propulsion Laboratory, I have gained experience in applied microbiology and planetary protection research. These experiences have allowed me to contribute to two scientific papers and develop first-author research focused on Far-UVC sterilization and bacterial spore survival.\nMy first-author work was selected for presentation at ICFUST 2026, where I will present research related to UV-based microbial control. In addition, I was awarded a $25,000 ARI Fellowship, which supported my research training and strengthened my path toward graduate-level scientific work.\nAs I continue in research, I hope to contribute to the development of UV-based microbial control strategies that can support both space exploration and public health. I am also passionate about mentorship, teaching, and helping future students see themselves in science."
+  },
+  {
+    "objectID": "about.html#skills-and-research-areas",
+    "href": "about.html#skills-and-research-areas",
+    "title": "About Me",
+    "section": "Skills and Research Areas",
+    "text": "Skills and Research Areas\n\nFar-UVC sterilization\nMicrobial contamination control\nPlanetary protection\nEnvironmental microbiology\nBacterial spore survival\nSurface-based microbiology experiments\nUV-based biocontrol\nScientific communication\nMentorship and teaching"
+  }
+]

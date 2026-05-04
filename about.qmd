@@ -1,0 +1,29 @@
+---
+title: "About Me"
+---
+
+I am a master's student in Biological Sciences at California State Polytechnic University, Pomona, with research experience in microbiology, Far-UVC sterilization, and planetary protection.
+
+![Research and academic experience.](images/IMG_3929.jpg){fig-alt="Joshua Urbano in a research or academic setting." fig-align="center" width="70%"}
+
+My research focuses on how 222 nm Far-UVC radiation affects bacterial spore survival on spacecraft-relevant surface materials. Through this work, I have developed experience with microbial plating, bacterial spore recovery, dose-response testing, surface-based experiments, and scientific communication.
+
+My interests connect environmental microbiology, contamination control, UV-based biocontrol, and infection prevention. I am especially interested in how ultraviolet technologies can be used to reduce microbial burden in settings where safety, cleanliness, and material compatibility are important.
+
+Through my work at the Jet Propulsion Laboratory, I have gained experience in applied microbiology and planetary protection research. These experiences have allowed me to contribute to two scientific papers and develop first-author research focused on Far-UVC sterilization and bacterial spore survival.
+
+My first-author work was selected for presentation at ICFUST 2026, where I will present research related to UV-based microbial control. In addition, I was awarded a \$25,000 ARI Fellowship, which supported my research training and strengthened my path toward graduate-level scientific work.
+
+As I continue in research, I hope to contribute to the development of UV-based microbial control strategies that can support both space exploration and public health. I am also passionate about mentorship, teaching, and helping future students see themselves in science.
+
+## Skills and Research Areas
+
+-   Far-UVC sterilization
+-   Microbial contamination control
+-   Planetary protection
+-   Environmental microbiology
+-   Bacterial spore survival
+-   Surface-based microbiology experiments
+-   UV-based biocontrol
+-   Scientific communication
+-   Mentorship and teaching

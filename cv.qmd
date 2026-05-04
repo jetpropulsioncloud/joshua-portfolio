@@ -1,0 +1,57 @@
+---
+title: "CV"
+---
+
+## Education
+
+**M.S. Biological Sciences**\
+California State Polytechnic University, Pomona
+
+**B.S. Biological Sciences**\
+California State Polytechnic University, Pomona
+
+## Research Experience
+
+**Jet Propulsion Laboratory**\
+Research experience in planetary protection, microbial contamination control, and Far-UVC sterilization.
+
+My work has included surface-based microbiology experiments, bacterial spore recovery, microbial plating, dose-response testing, and evaluation of UV-based sterilization approaches for spacecraft-relevant materials.
+
+## Selected Research Skills
+
+-   Microbial plating and colony enumeration
+-   Bacterial spore recovery
+-   Far-UVC exposure experiments
+-   Dose-response testing
+-   Surface-based microbiology assays
+-   Data analysis and figure preparation
+-   Scientific writing and presentation
+
+## Publications
+
+**Petersen, C., Buonanno, M., Guan, L., Hinzer, A., Urbano, J., Hashmi, R., Shuryak, I., Parker, C., & Welch, D. (2024).**\
+Susceptibility of extremophiles to far-UVC light for bioburden reduction in spacecraft assembly facilities. *Life Sciences in Space Research, 41*, 56–63.\
+<https://www.sciencedirect.com/science/article/pii/S2214552424000166>
+
+**Petersen, C., Urbano, J., Hinzer, A., Shuryak, I., Wang, E., Hashmi, R., Guan, L., Buonanno, M., & Welch, D. (2025).**\
+Susceptibility of microbes to far-UVC light (222 nm) on spacecraft and cleanroom surfaces. *Microbiology Spectrum.*\
+<https://journals.asm.org/doi/10.1128/spectrum.02276-25>
+
+## Presentations
+
+**ICFUST 2026**\
+Selected to present first-author research focused on Far-UVC sterilization, bacterial spore survival, and UV-based microbial control.
+
+## Awards and Honors
+
+-   \$25,000 ARI Fellowship
+-   Research fellowship support for applied microbiology, contamination control, and biological sciences
+
+## Research Interests
+
+-   Far-UVC sterilization
+-   Environmental microbiology
+-   Planetary protection
+-   UV-based biocontrol
+-   Infection prevention
+-   Microbial contamination control

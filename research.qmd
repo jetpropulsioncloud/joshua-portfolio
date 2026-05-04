@@ -1,0 +1,49 @@
+---
+title: "Research"
+---
+
+My research focuses on Far-UVC sterilization, microbial survival, and surface-associated contamination control. I am especially interested in how ultraviolet technologies can be used to reduce microbial burden in aerospace, environmental, and public health settings.
+
+## Master's Thesis
+
+My master's thesis evaluates the germicidal efficacy of 222 nm Far-UVC radiation against bacterial spores on spacecraft-relevant materials. This work examines how UV dose, surface material, microbial density, and irradiance flux influence microbial survival.
+
+The project is connected to planetary protection because spacecraft-associated microorganisms can create contamination concerns during space exploration missions. By studying how spores respond to Far-UVC exposure on different materials, this research helps evaluate whether 222 nm Far-UVC could serve as an additional sterilization approach for sensitive or mission-relevant surfaces.
+
+## Publications
+
+My research experience has contributed to two peer-reviewed scientific papers related to Far-UVC sterilization, microbial survival, and planetary protection.
+
+**2024 Publication**\
+I coauthored *Susceptibility of extremophiles to far-UVC light for bioburden reduction in spacecraft assembly facilities*, published in *Life Sciences in Space Research*. This study examined the use of 222 nm Far-UVC light as a microbial reduction tool for planetary protection and spacecraft assembly applications.
+
+**2025 Publication**\
+I also coauthored *Susceptibility of microbes to far-UVC light (222 nm) on spacecraft and cleanroom surfaces*, published in *Microbiology Spectrum*. This study evaluated microbial susceptibility to 222 nm Far-UVC across spacecraft- and cleanroom-relevant materials.
+
+## First-Author Research
+
+My first-author research focuses on the germicidal efficacy of 222 nm Far-UVC radiation against bacterial spores on spacecraft-relevant materials. This work examines how surface material, UV dose, microbial density, and irradiance flux influence bacterial spore survival.
+
+This first-author work was selected for presentation at ICFUST 2026, where I will present research related to Far-UVC sterilization and UV-based microbial control.
+
+## Research Support
+
+I was awarded a \$25,000 ARI Fellowship to support my research training and professional development. This support helped strengthen my experience in experimental microbiology, scientific communication, and applied contamination control research.
+
+## Research in Practice
+
+![Presenting research related to ultraviolet sterilization.](images/IMG_0342.jpg){fig-alt="Joshua Urbano presenting research related to ultraviolet sterilization." fig-align="center" width="70%"}
+
+![Research environment related to planetary protection and contamination control.](images/IMG_0312.jpg){fig-alt="Research environment related to planetary protection and contamination control." fig-align="center" width="70%"}
+
+![Research setup related to ultraviolet testing.](images/IMG_2309.jpg){fig-alt="Research setup related to ultraviolet testing." fig-align="center" width="70%"}
+
+## Research Areas
+
+-   222 nm Far-UVC sterilization
+-   Bacillus spore survival
+-   Spacecraft-relevant surface materials
+-   Planetary protection
+-   Microbial contamination control
+-   Environmental microbiology
+-   UV-based biocontrol

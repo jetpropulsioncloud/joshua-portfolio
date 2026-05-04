@@ -1,0 +1,38 @@
+---
+title: "Home"
+---
+
+![](images/IMG_2229.JPG){fig-alt="Joshua Urbano in a laboratory setting." fig-align="center" width="35%"}
+
+# Joshua Urbano
+
+I am a biological sciences researcher interested in Far-UVC sterilization, microbial survival, planetary protection, and UV-based biocontrol applications.
+
+My current work focuses on evaluating 222 nm Far-UVC radiation against bacterial spores on spacecraft-relevant materials. This research connects microbiology, environmental contamination control, aerospace research, and public health applications.
+
+## Research Interests
+
+-   Far-UVC sterilization
+-   Microbial contamination control
+-   Planetary protection
+-   Environmental microbiology
+-   UV-based biocontrol
+-   Infection prevention
+-   Surface-associated microbial survival
+
+## 
+
+## Current Focus
+
+My master's thesis examines how 222 nm Far-UVC radiation affects bacterial spore survival across different surface materials and exposure conditions. I am especially interested in how UV technologies can be used to reduce microbial burden in environments where cleanliness, safety, and material compatibility are important.
+
+## Research Highlights
+
+-   Coauthored two peer-reviewed scientific papers on Far-UVC sterilization, microbial survival, and planetary protection
+-   Developed first-author research on 222 nm Far-UVC sterilization of bacterial spores on spacecraft-relevant materials
+-   Selected to present first-author research at ICFUST 2026
+-   Awarded a \$25,000 ARI Fellowship to support research training and professional development
+
+## Career Goals
+
+My long-term goal is to become a professor and lead a research program focused on UV-based microbial control, environmental microbiology, and applied sterilization technologies. I hope to contribute to research that supports both public health and space exploration while also mentoring future students in science.
